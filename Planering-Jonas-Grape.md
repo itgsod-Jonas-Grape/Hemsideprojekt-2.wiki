@@ -26,4 +26,14 @@ St Daniels akademi är en religiös skola på svalbard. St Daniels akademi följ
 
 **Allahu**
 
-Allahu är en 16 årig undermåtig elev som vill ha vägledning för sin framtid och eventuellt öppna en snack bar. Han fick råd att titta up St.Daniels academi
+Allahu är en 16 årig undermåtig elev som vill ha vägledning för sin framtid och eventuellt öppna en snack bar. Han fick råd att titta up St.Daniels academi. Han tycker om att tillhöra något större än sig själv. Hans hobby är att titta på irans flagga.
+
+**Bozze**
+
+Bozze är en äldre gentleman som är ny lärare. Han gillar att programera python. Hans hobby är att röka cigaretter.
+
+##Scenarios
+
+**Allahu hittar sin framtid**
+
+En dag gick Allahu i skolan och undrade om hans framtid
