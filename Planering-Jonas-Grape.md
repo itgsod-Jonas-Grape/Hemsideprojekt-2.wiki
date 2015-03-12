@@ -10,7 +10,7 @@ St Daniels akademi är en religiös skola på svalbard. St Daniels akademi följ
 
 **3.** Beskrivningar av programmen  
 
-**4.** Skolans Historia  
+**4.** Om skolan 
 
 **5.** Bilder på Lärare (bara Daniel Berg)
 
