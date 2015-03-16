@@ -41,3 +41,5 @@ En dag gick Allahu i skolan och undrade om hans framtid, han skulle snart söka 
 **Bozze får job**
 
 Bozze har precis klarat lärar-utbildningen och är fult utbildad programmerings lärare. Han behöver ett bra första job. Han går till arbetsförmedlingen där han hittar en länk till St.Daniels akademi. När han gick in på sidan var det lätt att hitta deras kontakt information och maila om en lärartjänst.
+
+Richard och Islam har läst och godkännt
